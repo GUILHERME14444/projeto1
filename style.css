@@ -1,0 +1,174 @@
+/* Configurações Gerais e Cores (Paleta Azul) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f4f7f9;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Cabeçalho (Header) */
+header {
+    background-color: #002855; /* Azul Escuro */
+    color: #ffffff;
+    padding: 40px 0;
+    text-align: left;
+    border-bottom: 4px solid #00509d; /* Azul Médio */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #adc178; /* Um tom leve para contraste, ou use azul claro: #a3c2e0 */
+    color: #a3c2e0;
+}
+
+/* Seções de Conteúdo (Section) */
+section {
+    background-color: #ffffff;
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #003f88; /* Azul Intermediário */
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e6f0fa;
+    padding-bottom: 8px;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Imagens */
+.imagem-container {
+    text-align: center;
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #e6f0fa;
+    border-radius: 6px;
+}
+
+.imagem-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.legenda-imagem {
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 8px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Listas */
+ul {
+    list-style-position: inside;
+    margin-left: 10px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+ul li strong {
+    color: #00509d;
+}
+
+/* Tabela de Preços */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+}
+
+th {
+    background-color: #00509d;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+tr:hover {
+    background-color: #f1f5f9;
+}
+
+.plano-nome {
+    font-weight: bold;
+    color: #002855;
+}
+
+/* Links */
+a {
+    color: #00509d;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #002855;
+    text-decoration: underline;
+}
+
+.link-externo {
+    text-align: center;
+    background-color: #e6f0fa;
+}
+
+/* Rodapé (Footer) */
+footer {
+    background-color: #001833; /* Azul bem escuro */
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+footer a {
+    color: #a3c2e0;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
